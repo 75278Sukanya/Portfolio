@@ -1,8 +1,7 @@
 import React, {useContext} from "react";
 import {Fade} from "react-reveal";
 import "./Greeting.scss";
-import waveAnimation from "../../assets/lottie/wave.json";
-import DisplayLottie from "../../components/displayLottie/DisplayLottie";
+import portrait from "../../assets/images/sukanya-portrait.jpeg";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button";
 import {greeting} from "../../portfolio";
@@ -50,8 +49,8 @@ export default function Greeting() {
               </div>
             </div>
           </div>
-          <div className="greeting-wave" role="img" aria-label="Waving hand">
-            <DisplayLottie animationData={waveAnimation} />
+          <div className="greeting-portrait">
+            <img src={portrait} alt="Sukanya Pawal" />
           </div>
         </div>
       </div>
