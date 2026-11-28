@@ -6,8 +6,22 @@
   min-height: 100vh;
 }
 
+/* Previous animation sizing:
 .splash-animation-container {
   height: 50vh;
+}
+*/
+.splash-animation-container {
+  width: min(90vw, 600px);
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.splash-animation-container svg {
+  max-width: 100%;
+  max-height: 100%;
 }
 
 .splash-title-container {

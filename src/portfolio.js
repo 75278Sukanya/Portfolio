@@ -128,7 +128,7 @@ const educationInfo = {
   schools: [
     {
       schoolName: "GH Raisoni college of engineering and management pune",
-      logo: require("./assets/images/college_logo.jpg"),
+      logo: require("./assets/images/college_logo.png"),
       subHeader: "Master of Science in Computer Science",
       duration: "June 2018 - June 2022",
       descBullets: [
@@ -171,7 +171,7 @@ const workExperiences = {
     {
       role: "Technical support engineer",
       company: "Systools Software Pvt Ltd",
-      companylogo: require("./assets/images/company_logo.jpg"),
+      companylogo: require("./assets/images/company_logo.png"),
       date: "June 2023 – June 2024",
       desc: "Work:",
       descBullets: [
