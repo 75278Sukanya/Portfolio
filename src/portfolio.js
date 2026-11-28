@@ -20,10 +20,11 @@ const illustration = {
 };
 
 const greeting = {
+  displayGreeting: true,
   username: "Sukanya Pawal",
   title: "Hi all, I'm Sukanya",
   subTitle: emoji(
-    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
+    "I’m a software developer who loves turning ideas into useful, interactive experiences. From building web apps and games with JavaScript / Reactjs / Nodejs / React Native to solving tricky technical problems, I enjoy learning, experimenting, and making things work better."
   ),
   resumeLink:
     "https://drive.google.com/file/d/1JN63MYgdnoXQYcy4F3QFiUAR0fpeZzf2/view?usp=drive_link",
@@ -192,14 +193,14 @@ To know how to get github key look at readme.md */
 
 const openSource = {
   showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Bloome",
-  subtitle: "for women",
+  title: "Projects",
+  subtitle: "built by me",
   projects: [
     {
       image: require("./assets/images/bloome.png"),
