@@ -51,7 +51,7 @@ const skillsSection = {
     emoji(
       "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"
     ),
-    emoji("⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks"),
+    emoji("⚡ Progressive Web Applications"),
     emoji(
       "⚡ Integration of third party services such as Firebase/ Digital Ocean"
     )
@@ -170,18 +170,17 @@ const workExperiences = {
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
-      role: "Technical support engineer",
+      role: "Software engineer",
       company: "Systools Software Pvt Ltd",
       companylogo: require("./assets/images/company_logo.png"),
       date: "June 2023 – June 2024",
       desc: "Work:",
       descBullets: [
-        "Analyzed application failures and migration issues across enterprise software environments to identify root causes",
-        "Troubleshot complex Google Workspace-to-Microsoft 365 migrations involving authentication, API permissions,etc",
-        "Investigated Outlook migration failures involving custom folders and helped identify restrictive folder-selection behavior",
-        " Partnered with development teams to reproduce defects, communicate findings, and verify fixes for production issues.",
-        "Validated migration outcomes and application behavior through functional testing and systematic issue reproduction.",
-        " Documented troubleshooting steps, issue findings, and resolution outcomes to support consistent technical follow-up"
+        "Investigated issues related to data processing, API integrations and migration workflows.",
+        "Implemented minor feature enhancements and code modifications based on application requirements.",
+        "Performed functional testing and validated application behavior after code modifications.",
+        " Assisted in fixing bugs and improving existing application functionality under the guidance of senior developers.",
+        "Validated migration outcomes and application behavior through functional testing and systematic issue reproduction."
       ]
     }
    
@@ -255,62 +254,6 @@ const achievementSection = {
   display: true // Set false to hide this section, defaults to true
 };
 
-// Blogs Section
-
-const blogSection = {
-  title: "Blogs",
-  subtitle:
-    "With Love for Developing cool stuff, I love to write and teach others what I have learnt.",
-  displayMediumBlogs: "false", // Set true to display fetched medium blogs instead of hardcoded ones
-  blogs: [
-    {
-      url: "https://blog.usejournal.com/create-a-google-assistant-action-and-win-a-google-t-shirt-and-cloud-credits-4a8d86d76eae",
-      title: "Win a Google Assistant Tshirt and $200 in Google Cloud Credits",
-      description:
-        "Do you want to win $200 and Google Assistant Tshirt by creating a Google Assistant Action in less then 30 min?"
-    },
-    {
-      url: "https://medium.com/@saadpasta/why-react-is-the-best-5a97563f423e",
-      title: "Why REACT is The Best?",
-      description:
-        "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
-    }
-  ],
-  display: false // Set false to hide this section, defaults to true
-};
-
-// Talks Sections
-
-const talkSection = {
-  title: "TALKS",
-  subtitle: emoji(
-    "I LOVE TO SHARE MY LIMITED KNOWLEDGE AND GET A SPEAKER BADGE 😅"
-  ),
-
-  talks: [
-    {
-      title: "Build Actions For Google Assistant",
-      subtitle: "Codelab at GDG DevFest Karachi 2019",
-      slides_url: "https://bit.ly/saadpasta-slides",
-      event_url: "https://www.facebook.com/events/2339906106275053/"
-    }
-  ],
-  display: false // Set false to hide this section, defaults to true
-};
-
-// Podcast Section
-
-const podcastSection = {
-  title: emoji("Podcast 🎙️"),
-  subtitle: "I LOVE TO TALK ABOUT MYSELF AND TECHNOLOGY",
-
-  // Please Provide with Your Podcast embeded Link
-  podcast: [
-    "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
-  ],
-  display: false // Set false to hide this section, defaults to true
-};
-
 // Resume Section
 const resumeSection = {
   title: "Resume",
@@ -349,9 +292,6 @@ export {
   openSource,
   bigProjects,
   achievementSection,
-  blogSection,
-  talkSection,
-  podcastSection,
   contactInfo,
   twitterDetails,
   isHireable,
